@@ -69,5 +69,5 @@
 ---
 
 <p align="center">
-    <i>Light and Shadaw</i>
+    <i>Light and Shadow</i>
 </p>
