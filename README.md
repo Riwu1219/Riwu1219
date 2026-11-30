@@ -58,7 +58,7 @@
                 Game Engine Architecture<br>
                 Low-level Programming<br>
                 Graphics Programming<br>
-                AI Agent Systems<br>
+                Custom Rendering Pipeline<br>
                 Blender
                 <br><br>
             </td>
