@@ -34,11 +34,6 @@ from gameplay mechanics to engine-level systems.
 - AI Agent Systems
 - Blender
 
-## Projects
-
-| Project | Description | Technology |
-| --- | --- | --- |
-| Moon Drifter | PCVR space exploration game | Unity, HDRP, C# |
 
 ---
 
