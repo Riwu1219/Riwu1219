@@ -23,9 +23,7 @@
     Exploring graphics programming and performance optimization.
     <br>
     I enjoy discovering how games work behind the scenes,
-    <br>
     from gameplay mechanics to engine-level systems
-    <br>
     and the fusion of art and technology.
 </p>
 
@@ -70,5 +68,5 @@
 ---
 
 <p align="center">
-    <i>Art, breathtaking.</i>
+    <i>Light and Shadaw</i>
 </p>
