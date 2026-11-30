@@ -12,7 +12,7 @@ learning graphics programming and performance optimization,
 currently studying at Hong Kong University of Science and Technology
 
 I enjoy exploring how games work behind the scenes,
-from gameplay mechanics to engine-level systems.
+from gameplay mechanics to engine-level systems and the fusion of art and technology.
 
 ## Tech Stack
 
