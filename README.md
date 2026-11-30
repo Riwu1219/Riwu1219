@@ -16,7 +16,8 @@
 <p align="center">
     A junior game developer currently studying BEng Computer Engineering at
     <br>
-    <strong>Hong Kong University of Science and Technology.</strong>
+    <strong>Hong Kong University of Science and Technology.</strong> <br>
+    <br> Graduated from HKIIT with a Higher Diploma in Games and Animation (Distinction)
 </p>
 
 <p align="center">
