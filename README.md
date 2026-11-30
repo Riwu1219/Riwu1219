@@ -16,7 +16,11 @@ from gameplay mechanics to engine-level systems and the fusion of art and techno
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=unity,cs,cpp,py,git,github)](https://skillicons.dev)
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=unity,cs,cpp,py,git,github" />
+  </a>
+</p>
 
 ## Technical Interests
 
