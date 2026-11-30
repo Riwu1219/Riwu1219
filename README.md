@@ -4,7 +4,7 @@
 <p align="center">
     <strong>Junior Game Developer</strong>
     <br>
-    Unity · C# · Graphics Programming
+    Unity · C#
 </p>
 
 <p align="center">
