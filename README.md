@@ -8,7 +8,8 @@
 ## About Me
 
 A junior game developer passionate about game development,
-graphics programming and performance optimization.
+learning graphics programming and performance optimization, 
+currently studying at Hong Kong University of Science and Technology
 
 I enjoy exploring how games work behind the scenes,
 from gameplay mechanics to engine-level systems.
@@ -22,7 +23,7 @@ from gameplay mechanics to engine-level systems.
 - Game Development
 - Real-time Rendering
 - Shader Programming
-- Physics Simulation
+- Inverse Kinematic Animation
 - Performance Optimization
 
 ## Currently Learning
@@ -31,6 +32,7 @@ from gameplay mechanics to engine-level systems.
 - Low-level Programming
 - Graphics Programming
 - AI Agent Systems
+- Blender
 
 ## Projects
 
