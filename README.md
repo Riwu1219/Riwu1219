@@ -29,57 +29,29 @@
 
 <br>
 
+<h2 align="center">Technical Profile</h2>
+
 <div align="center">
-    <table>
-        <tr>
-            <th align="center" width="350">
-                Technical Interests
-            </th>
-            <th align="center" width="350">
-                Currently Learning
-            </th>
-        </tr>
-        <tr>
-            <td align="center">
-                Game Development
-            </td>
-            <td align="center">
-                Game Engine Architecture
-            </td>
-        </tr>
-        <tr>
-            <td align="center">
-                Real-time Rendering
-            </td>
-            <td align="center">
-                Low-level Programming
-            </td>
-        </tr>
-        <tr>
-            <td align="center">
-                Shader Programming
-            </td>
-            <td align="center">
-                Graphics Programming
-            </td>
-        </tr>
-        <tr>
-            <td align="center">
-                Inverse Kinematic Animation
-            </td>
-            <td align="center">
-                AI Agent Systems
-            </td>
-        </tr>
-        <tr>
-            <td align="center">
-                Performance Optimization
-            </td>
-            <td align="center">
-                Blender
-            </td>
-        </tr>
-    </table>
+  <table>
+    <tr>
+      <td align="center" width="350" valign="top">
+        <h3>Technical Interests</h3>
+        Game Development<br><br>
+        Real-time Rendering<br><br>
+        Shader Programming<br><br>
+        Inverse Kinematic Animation<br><br>
+        Performance Optimization
+      </td>
+      <td align="center" width="350" valign="top">
+        <h3>Currently Learning</h3>
+        Game Engine Architecture<br><br>
+        Low-level Programming<br><br>
+        Graphics Programming<br><br>
+        AI Agent Systems<br><br>
+        Blender
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
