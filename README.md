@@ -8,17 +8,15 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-    A junior game developer passionate about game development,
-    learning graphics programming and performance optimization.
-    <br>
-    Currently studying at Hong Kong University of Science and Technology.
+    A junior game developer.
+    <br> Learning graphics programming and performance optimization.
+    <br> Currently studying at Hong Kong University of Science and Technology.
 </p>
 
 <p align="center">
     I enjoy exploring how games work behind the scenes,
     <br>
-    from gameplay mechanics to engine-level systems
-    and the fusion of art and technology.
+    from gameplay mechanics to engine-level systems and the fusion of art and technology.
 </p>
 
 <h2 align="center">Tech Stack</h2>
