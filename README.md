@@ -14,7 +14,7 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-    A junior game developer currently studying at
+    A junior game developer currently studying BEng Computer Engineering at
     <br>
     <strong>Hong Kong University of Science and Technology.</strong>
 </p>
