@@ -70,5 +70,5 @@
 ---
 
 <p align="center">
-    <i>Art is my life, breathtaking.</i>
+    <i>Art, breathtaking.</i>
 </p>
